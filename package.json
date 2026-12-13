@@ -1,0 +1,16 @@
+{
+  "name": "juice-shop-basket-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Практическая работа 7. Проверки корзины OWASP Juice Shop",
+  "scripts": {
+    "test": "playwright test",
+    "test:basket": "playwright test tests/basket.spec.js",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "browsers:install": "playwright install chromium",
+    "report": "playwright show-report reports/latest --host 127.0.0.1"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "@playwright/test": "1.65.1" }
+}
